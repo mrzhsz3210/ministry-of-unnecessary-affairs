@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#16352d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="无用事务部">
+  <meta name="description" content="在诺岚帝国拆阅荒唐公文、签发批示、结算办公日。可离线游玩的单机经营游戏。">
+  <title>无用事务部 · 部长办公桌</title>
+  <link rel="icon" href="./assets/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./pwa.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="mast"><div class="mast-inner">
+    <div class="wordmark"><img src="./assets/apple-touch-icon.png" width="37" height="37" alt=""><div><span lang="de">KAISERREICH NOLAN</span><strong>无用事务部</strong></div></div>
+    <button class="manual-button" type="button" data-command="manual" aria-label="部务手册"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5q4-2 9 1 5-3 9-1v14q-4-2-9 1-5-3-9-1zM12 6v14"/></svg>部务手册</button>
+  </div></header>
+  <main id="main" tabindex="-1"><p class="loading">正在开启本地档案……</p></main>
+  <nav id="navigation" aria-label="部内导航" hidden>
+    <button type="button" data-command="nav" data-value="desk"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18v3H3zM6 17v4m12-4v4M6 10l2-6h4l2 6H6zm4 0v4"/></svg>办公桌</button>
+    <button type="button" data-command="nav" data-value="inbox"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m4 7 8 6 8-6"/></svg>收发室</button>
+    <button type="button" data-command="nav" data-value="archive"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 12h16m-10-4h4m-4 8h4"/></svg>档案室</button>
+  </nav>
+  <div id="dialog-layer" hidden>
+    <div class="dialog-frame" role="dialog" aria-modal="true" aria-labelledby="dialog-title" tabindex="-1">
+      <div class="dialog-heading"><h2 id="dialog-title"></h2><button type="button" class="dialog-close" data-command="dismiss" aria-label="关闭">×</button></div>
+      <div id="dialog-content"></div>
+    </div>
+  </div>
+  <p id="announcer" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="loading">请在 Safari 的网站设置中启用 JavaScript，然后重新打开游戏。</p></noscript>
+</body>
+</html>

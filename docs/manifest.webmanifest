@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "无用事务部",
+  "short_name": "无用事务部",
+  "description": "在洛维恩的办公桌上签批来件，无限任期的离线经营游戏。",
+  "lang": "zh-Hans",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#193b32",
+  "background_color": "#f3ebda",
+  "icons": [
+    {"src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

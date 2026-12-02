@@ -1,8 +1,8 @@
 # 无用事务部
 
-《道阻且长》衍生的安卓单机经营游戏。在诺岚帝国首都洛维恩，你有一张办公桌、一枚印章、八十洛朗，以及明天还得来上班的充分理由。
+《道阻且长》衍生的单机经营游戏，可在 iPhone 浏览器和 Android 手机上游玩。在诺岚帝国首都洛维恩，你有一张办公桌、一枚印章、八十洛朗，以及明天还得来上班的充分理由。
 
-**[下载 Android APK（0.1.0 调试版）](https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/releases/download/v0.1.0/ministry-0.1.0-debug.apk)**　·　[版本说明](https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/releases/tag/v0.1.0)　·　[CELE杨的个人网站](https://celeyang.ok.kimi.link/)
+**[iPhone / 浏览器直接开玩](https://mrzhsz3210.github.io/ministry-of-unnecessary-affairs/)**　·　[下载 Android APK](https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/releases/download/v0.1.0/ministry-0.1.0-debug.apk)　·　[Android 版本说明](https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/releases/tag/v0.1.0)　·　[CELE杨的个人网站](https://celeyang.ok.kimi.link/)
 
 ![洛维恩部长办公桌上的来件与印章](app/src/main/res/drawable-nodpi/office_desk.webp)
 
@@ -20,7 +20,11 @@
 2. 读完申请和附件，选择**批准、驳回、暂缓或退回补充材料**，确认预计影响后再签发。暂缓件明天回桌，补件隔一天回来。批准和驳回都会留下可以重读的原卷与回执。
 3. 想下班就点「结束办公日」。账房会核算财政、公民满意度、行政信誉和行政效率。任期里有八种随机记事和一份藏起来的档案。即使找到了它，第二天的邮袋也照送。
 
-用 Android 8.0 或以上版本打开 APK 并安装，竖屏即可游玩。首次开门就可以离线。签批和日结自动存到本机，下次原桌续办。确实想换一批烦恼，请到「部务手册」确认重置存档。
+**iPhone** 用 Safari 打开上方的「直接开玩」即可。要常驻桌面，点「分享 → 添加到主屏幕 → 添加」，如果看到「作为网页 App 打开」，将它开启。第一次从主屏幕图标进入时保持联网，等「部务手册」显示「离线文件已备齐」后就可以断网办公了。[Apple 操作图解](https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios)
+
+**Android** 用 Android 8.0 或更高版本打开 APK 并安装，首次开门就可以离线。
+
+两版都在签批和日结后自动存到本机。网页版与 Android 安装包各自保管任期。用 iPhone 主屏幕版游玩时，之后也从同一个图标进入；清除网站数据会清除相应存档。确实想换一批烦恼，请到「部务手册」确认重置。
 
 ## 自行开设分部
 
@@ -32,6 +36,8 @@
 | 运行设备测试（需连接手机或启动模拟器） | `.\gradlew.bat connectedDebugAndroidTest` | `./gradlew connectedDebugAndroidTest` |
 
 生成的安装包在 `app/build/outputs/apk/debug/app-debug.apk`。0.1.0 已通过 12 项规则测试、6 项 Android 设备测试，并在断网的 Android 10 模拟器上验证了强制停止后的存档恢复。
+
+网页版直接发布仓库 `main` 分支的 `docs/` 目录。本地运行 `python -m http.server 8000 --directory docs` 后访问 `http://localhost:8000/`。更新安卓案目或值日事件后，运行 `python tools/export-web-catalog.py` 同步文本；修改网页后运行 `python tools/web_cache.py` 更新离线资源版本。
 
 要添一件麻烦，请翻[公文目录](app/src/main/java/com/nolan/ministry/domain/Catalog.kt)。要弄清它为什么花了这么多钱，请翻[经营与签批规则](app/src/main/java/com/nolan/ministry/domain/Game.kt)。
 
