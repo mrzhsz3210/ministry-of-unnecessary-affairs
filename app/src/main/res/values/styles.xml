@@ -1,0 +1,10 @@
+<resources>
+    <style name="MinistryTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#172A25</item>
+        <item name="android:statusBarColor">#172A25</item>
+        <item name="android:navigationBarColor">#172A25</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:colorAccent">#C4A46D</item>
+    </style>
+</resources>
