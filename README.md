@@ -28,6 +28,8 @@
 
 ## 自行开设分部
 
+推送到 `main` 或提交拉取请求时，涉及 Android 的改动会触发[安卓测试](https://github.com/mrzhsz3210/ministry-of-unnecessary-affairs/actions/workflows/android.yml)。也可以在该页点 **Run workflow** 手动重跑。流程使用 JDK 17 构建调试版，先跑规则测试，再在全新的 Android 10 模拟器上运行界面和存档测试。打开运行记录，在 Artifacts 中下载测试报告，保留 7 天。流程不使用个人签名，不发布安装包。
+
 项目使用 Kotlin、Jetpack Compose 和 Room。用 Android Studio 打开仓库根目录，选 JDK 17，安装 Android SDK Platform 34 和 Build Tools 34.0.0。首次构建需要联网获取依赖。
 
 | 操作 | Windows PowerShell | macOS / Linux |
